@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vigenere Cipher Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Vigenere Cipher</h1>
+
+    <textarea id="inputText" placeholder="Enter text here"></textarea>
+
+    <input type="text" id="key" placeholder="Enter key">
+
+    <input type="file" id="fileInput" accept=".txt">
+
+    <div class="buttons">
+        <button onclick="processText('encrypt')">Encrypt</button>
+        <button onclick="processText('decrypt')">Decrypt</button>
+    </div>
+
+    <textarea id="outputText" placeholder="Result will appear here" readonly></textarea>
+
+    <button onclick="downloadResult()">Download Result</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
